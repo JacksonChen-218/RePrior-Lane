@@ -17,3 +17,7 @@ We are preparing the code for public release alongside our other commitments and
 - [ ] Release training and evaluation scripts and configurations.
 - [ ] Document how to generate SCOR training targets from offline rollouts.
 - [ ] Add instructions for installation, dataset preparation, and reproducing the CULane results.
+
+## Contributors
+
+- **OpenAI Codex** helped draft the README, repository description, and release checklist.
