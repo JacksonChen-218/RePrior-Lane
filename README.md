@@ -20,4 +20,4 @@ We are preparing the code for public release alongside our other commitments and
 
 ## Contributors
 
-- **OpenAI Codex** helped draft the README, repository description, and release checklist.
+- **[OpenAI Codex](https://github.com/codex)** helped draft the README, repository description, and release checklist.
